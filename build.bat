@@ -6,7 +6,7 @@ echo ==========================
 
 if not exist build mkdir build
 
-copy index.html build\index.html
+copy /Y index.html build\index.html
 
 echo.
 echo Build Completed Successfully!
